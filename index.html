@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=100%">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<title>INDEX</title>
+	<style>
+		*{
+			margin: 0;
+			box-sizing: border-box;
+			font-family: sans-serif;
+		}
+		body {
+			background: #F9FAFB;
+		}
+		.top_nav {
+			padding: 20px;
+			background: #fff;
+		    border-bottom: 1px solid #ccc;
+		    display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:25px 4%;
+            position:fixed;
+            z-index: 9999;
+            width: 100%;
+            top:0;      
+            text-emphasis: #F9FAFB;
+		    }
+	    
+		.logo {
+			float: right;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			padding: 15px;
+			width: 30px;
+			height: 30px;
+			top: 50px;
+			border-radius: 50%;
+			background:linear-gradient(45deg, #ccc, #F3F4F6);
+			color: #285A48;
+			}
+		.side{
+	
+	        font-size: 15px !important;
+	        display: none;
+	        height: 100vh;	     
+	        width: 200px;
+	        position: fixed;
+	        z-index: 99999;
+	        padding: 20px 32px;
+	        background:#f5f6fa;
+	        overflow: auto;
+	        top: 80px;
+        }
+
+
+        .side i{
+	        display:block;
+	        text-decoration: none;
+	        line-height: 10px;
+	        padding:32px 20px;
+	        color: #333;
+	        border: 5px;
+	        border-radius:12px;
+        }
+        .side i:hover{
+            cursor: pointer;
+            color: plum;
+            border: 1px solid purple;
+            transition: 0 .2s ease-in-out;
+    
+        }
+        .feat {
+        	padding: 5px 25px;
+        	line-height: 40px;
+        	color: blueviolet;
+        	font-size: 20px;
+        	font-weight: bold;
+
+        }
+
+			.message{
+				padding: 30px;
+				text-align: justify-content;
+				line-height: 60px;
+				color: whitesmoke;
+				border-radius: 10px;
+				background: #111827;
+			}
+
+			.work {
+				background-color: #1A1953;
+				height: 90px;
+				color: #fff;
+				font-size: 20px;
+			}
+			.view {
+				background-color: #162E93;
+				height: 40px;
+				color: #fff;
+				font-size: 12px;
+	            border-radius:5px;
+	            padding:10px;
+	            display:block;	           
+                border:none;
+                color:white;
+                cursor:pointer;                
+              }
+              .projects {
+              	background-color: aliceblue;
+              	width: 100%;
+	            position:absolute;
+		        padding:5px;
+	            animation:floatee .5s linear forwards;
+              }
+              .parent {
+              	display: grid;
+              	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+              	}
+              .sub_card {
+              	
+                gap:30px;	
+				bottom: 0;
+				width: 100%;
+				padding: 20px;
+              }
+              
+              .card{
+                background:#111827;
+                border:1px solid skyblue;
+                border-radius:24px;
+                overflow:auto;
+                transition:.3s;
+              }
+
+              .card:hover{
+                transform:translateY(-8px);
+                border-color: #f5f6fa;
+                cursor:pointer;
+	            border-radius:12px;
+	            transition:0.8s ease-in-out;
+              }
+
+              .card-image{
+                height:200px;
+                background:linear-gradient( 135deg, #1E3A8A, #7C3AED);
+              }
+
+              .card h3{
+                padding:20px 20px 10px;
+              }
+
+              .card p{
+                padding:0 15px 15px;
+                color: #9CA3AF;
+                line-height:1;
+              }
+              .section-title{
+              	color: #000;
+              	font-size: 50px;
+              
+              }
+              .about{
+                display:grid;
+                grid-template-columns:1fr 1fr;
+                gap:60px;
+                align-items:center;
+              }
+
+              .main_image{
+                height:400px;
+                width: 300px;
+                margin: 50px;
+                border-radius:30px;
+                background:linear-gradient(135deg,#1F2937,#111827);
+                border:1px solid #4682b4;
+              }
+              .about-content h1{
+                color: blueviolet;
+                line-height:40px;
+                margin: 30px;
+                font-size: 30px 0;
+              }
+              .about-content p{
+                color:blueviolet;
+                line-height:40px;
+                margin:30px 0;                
+              }
+              .btn{
+                padding:15px 28px;
+                border:none;
+                border-radius:14px;
+                background:linear-gradient(135deg #3B82F6 #8B5CF6);
+                color:white;
+                font-weight:600;
+                cursor:pointer;
+                transition:.3s;
+              }
+
+              .btn:hover{
+                transform:translateY(-3px);
+                box-shadow:0 10px 30px skyblue;
+	            }
+              .Ready {
+                margin:80px 8%;
+                padding:80px;
+                text-align:center;
+                border-radius:32px;
+                background:linear-gradient(135deg,#1D4ED8,#7C3AED);
+              }
+
+              .Ready h2{
+                font-size:3rem;
+                margin-bottom:20px;
+              }
+
+              .Ready p{
+                margin-bottom:30px;
+                color:rgba(255,255,255,0.8);
+              }
+              .start {
+              	background-color: #162E93;
+				height: 40px;
+				color: #fff;
+				font-size: 12px;
+	            border-radius:5px;
+	            padding:10px;
+	            text-align: center;	           
+                border:none;
+                color:white;
+                cursor:pointer;
+              }
+              .bottom_nav {
+              	background: #1E3A8A;
+              	font-size: 15px;
+              	text-align: center;
+              	padding: 10px;
+
+              }
+
+            @media(max-width:500px){
+
+              .message h1{
+                font-size:2.8rem;
+              }
+              .about{
+                grid-template-columns:1fr;
+              }
+              .view{
+                flex-direction:column;
+              }
+             
+              }
+              .Ready{
+                padding:50px 30px;
+              }
+              .Ready h2{
+                font-size:2rem;
+              }
+}
+
+
+
+
+
+			
+	</style>
+</head>
+<body>
+	<nav class="top_nav">
+	   <button class="popup" onclick="toggle_pop()">&#9776;</button>
+		
+		<div class="logo">
+			JS
+		</div>
+	</nav>
+
+<div class="side" id="popup">
+	<i class="fa fa-home">&nbsp;&nbsp;&nbsp;HOME</i>
+	<i class="fa fa-gear">&nbsp;&nbsp;&nbsp;SETTINGS</i>
+	<i class="fa fa-envelope">&nbsp;&nbsp;&nbsp;CONTACT</i>
+	<i class="fa fa-user">&nbsp;&nbsp;&nbsp;USER</i>
+	<i class="fa fa-power-off">&nbsp;&nbsp;&nbsp;SIGN OUT</i>
+
+</div>
+	<br><br><br><br><br><br>
+	<center>
+	<div class="message">
+		<h3 port>Hi, I'm Babalola Janemart
+		Web Developer, Graphics Designer</h3>
+		<span class="work">Featured work and creative projects</span>
+		<br/>
+		<button class="view">View my work</button>
+	</div>
+   </center>
+
+    
+	<div class="projects_title">
+		<p class="feat">Featured Projects</p>
+		<div class="parent">
+		<div class="sub_card">
+			<div class="card">
+			<div class="card-image"></div>
+				<h3>Project image 1</h3>
+				<p>
+        	       Brief desciption of the project here
+                </p>
+            </div>
+		</div>
+		<div class="sub_card">
+			<div class="card">
+			<div class="card-image"></div>
+				<h3>Project image 2</h3>
+				<p>
+        	       Brief desciption of the project here
+                </p>
+            </div>
+		</div>
+		<div class="sub_card">
+			<div class="card">
+			<div class="card-image"></div>
+				<h3>Project image 3</h3>
+				<p>
+        	       Brief desciption of the project here
+                </p>
+            </div>
+         </div>
+     </div>
+ </div>
+
+
+	<section class="about">
+	<div><img src="janesmart.jpg" alt="Janemart" class="main_image"/></div>
+	<div class="about-content">
+
+      <div class="section-title">
+        About Me
+      </div>
+      <h1>I am Babalola Janemart, A Mechatronics Engineer,Graphics designer, Web developer, Data Analyst(Business Analyst)</p>
+		<p>
+        I create clean, modern and scalable
+        interfaces with strong attention
+        to detail and user experience.
+      </p>
+      <button class="btn">
+        Learn more
+      </button>
+
+    </div>
+
+  </section>
+
+	<div class="Ready">
+		<b>Ready to work together?</b>
+		<p>Get in touch and let's create something amazing </p>
+			<button class="start">Start a project</button>
+	</div>	
+
+	<div class="bottom_nav">
+		<p>&copy; 2026 Janemart. All Rights Reserved</p>
+	</div>
+
+
+
+<script>
+	let popup = document.getElementById("popup");
+function toggle_pop(){
+	if (popup.style.display === 'block'){
+		popup.style.display = 'none';
+	}else{
+		popup.style.display = 'block';
+	}  
+}
+</script>
+
+</body>
+</html>
