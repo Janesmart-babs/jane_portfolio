@@ -16,17 +16,26 @@
 		.top_nav {
 			padding: 20px;
 			background: #fff;
-		    border-bottom: 1px solid #ccc;
-		    display:flex;
-            justify-content:space-between;
-            align-items:center;
-            padding:25px 4%;
-            position:fixed;
-            z-index: 9999;
-            width: 100%;
-            top:0;      
-            text-emphasis: #F9FAFB;
+		  border-bottom: 1px solid #ccc;
+		  display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:25px 4%;
+      position:fixed;
+      z-index: 9999;
+      width: 100%;
+      top:0;      
+      text-emphasis: #F9FAFB;
 		    }
+		.popup {
+			padding: 5px;
+		} 
+		.popup:hover{
+			border-radius: 5px;
+			background: #F3F4F6;
+			color: #fff;
+			transition: .5s ease-in-out;
+		}
 	    
 		.logo {
 			float: right;
@@ -41,19 +50,18 @@
 			background:linear-gradient(45deg, #ccc, #F3F4F6);
 			color: #285A48;
 			}
-		.side{
-	
-	        font-size: 15px !important;
-	        display: none;
-	        height: 100vh;	     
-	        width: 200px;
-	        position: fixed;
-	        z-index: 99999;
-	        padding: 20px 32px;
-	        background:#f5f6fa;
-	        overflow: auto;
-	        top: 80px;
-        }
+		.side{	
+	    font-size: 15px !important;
+	    display: none;
+	    height: 100vh;	     
+	    width: 200px;
+	    position: fixed;
+	    z-index: 99999;
+	    padding: 20px 32px;
+	    background:#f5f6fa;
+	    overflow: auto;
+	    top: 80px;
+      }
 
 
         .side i{
@@ -83,17 +91,21 @@
 
 			.message{
 				padding: 30px;
+				font-size: 30px;
 				text-align: justify-content;
-				line-height: 60px;
-				color: whitesmoke;
+				line-height: 50px;
+				color:#fff;
 				border-radius: 10px;
 				background: #111827;
 			}
 
 			.work {
 				background-color: #1A1953;
-				height: 90px;
+				max-width: 600px;
+				padding: 10px;
+				border-radius: 8px;
 				color: #fff;
+				line-height: 45px;
 				font-size: 20px;
 			}
 			.view {
@@ -101,37 +113,37 @@
 				height: 40px;
 				color: #fff;
 				font-size: 12px;
-	            border-radius:5px;
-	            padding:10px;
-	            display:block;	           
-                border:none;
-                color:white;
-                cursor:pointer;                
-              }
-              .projects {
-              	background-color: aliceblue;
-              	width: 100%;
-	            position:absolute;
-		        padding:5px;
-	            animation:floatee .5s linear forwards;
-              }
-              .parent {
-              	display: grid;
-              	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-              	}
-              .sub_card {
-              	
-                gap:30px;	
+	      border-radius:5px;
+	      padding:10px;
+	      display:block;	           
+        border:none;
+        color:white;
+        cursor:pointer;                
+        }
+      .projects {
+        background-color: aliceblue;
+        width: 100%;
+	      position:absolute;
+		    padding:5px;
+	      animation:floatee .5s linear forwards;
+        }
+      .parent {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        .sub_card {
+        gap:30px;	
 				bottom: 0;
 				width: 100%;
 				padding: 20px;
-              }
+        }
               
               .card{
                 background:#111827;
                 border:1px solid skyblue;
                 border-radius:24px;
                 overflow:auto;
+                color: #fff;
                 transition:.3s;
               }
 
@@ -145,6 +157,7 @@
 
               .card-image{
                 height:200px;
+                width: 100%;
                 background:linear-gradient( 135deg, #1E3A8A, #7C3AED);
               }
 
@@ -159,41 +172,39 @@
               }
               .section-title{
               	color: #000;
-              	font-size: 50px;
+              	font-size: 30px;
+              
               
               }
               .about{
                 display:grid;
                 grid-template-columns:1fr 1fr;
-                gap:60px;
-                align-items:center;
+                gap:10px;
               }
 
+
               .main_image{
-                height:400px;
-                width: 300px;
-                margin: 50px;
+                width: 100%;
                 border-radius:30px;
                 background:linear-gradient(135deg,#1F2937,#111827);
                 border:1px solid #4682b4;
               }
-              .about-content h1{
-                color: blueviolet;
-                line-height:40px;
-                margin: 30px;
-                font-size: 30px 0;
+              .img {
+              	padding: 20px;
               }
-              .about-content p{
-                color:blueviolet;
+              .about-content{
+                color: #000;
                 line-height:40px;
-                margin:30px 0;                
+                font-size: 20px;
               }
+              
               .btn{
+              	display: block;
                 padding:15px 28px;
                 border:none;
                 border-radius:14px;
-                background:linear-gradient(135deg #3B82F6 #8B5CF6);
-                color:white;
+                background:#0000cd;
+                color:#f5f6fa;
                 font-weight:600;
                 cursor:pointer;
                 transition:.3s;
@@ -208,28 +219,31 @@
                 padding:80px;
                 text-align:center;
                 border-radius:32px;
-                background:linear-gradient(135deg,#1D4ED8,#7C3AED);
+                background:#111827;
+                position: relative;
               }
 
-              .Ready h2{
-                font-size:3rem;
+              .Ready b{
+                font-size:50px;
                 margin-bottom:20px;
+                color: gold;
               }
 
               .Ready p{
-                margin-bottom:30px;
-                color:rgba(255,255,255,0.8);
+                margin-bottom:20px;
+                color:#f5f6fa;
               }
               .start {
               	background-color: #162E93;
-				height: 40px;
-				color: #fff;
-				font-size: 12px;
-	            border-radius:5px;
-	            padding:10px;
-	            text-align: center;	           
+				        position: absolute;
+				        top: 100%;
+				        left: 50%;
+				        transform: translate(-50%,-50%);
+				        color: #fff;
+				        font-size: 12px;
+	              border-radius:7px;
+	              padding:10px;	            	                      
                 border:none;
-                color:white;
                 cursor:pointer;
               }
               .bottom_nav {
@@ -237,6 +251,7 @@
               	font-size: 15px;
               	text-align: center;
               	padding: 10px;
+              	color: #F9FAFB;
 
               }
 
@@ -279,18 +294,17 @@
 
 <div class="side" id="popup">
 	<i class="fa fa-home">&nbsp;&nbsp;&nbsp;HOME</i>
-	<i class="fa fa-gear">&nbsp;&nbsp;&nbsp;SETTINGS</i>
+	<i class="fa fa-briefcase">&nbsp;&nbsp;&nbsp;SERVICES</i>
 	<i class="fa fa-envelope">&nbsp;&nbsp;&nbsp;CONTACT</i>
-	<i class="fa fa-user">&nbsp;&nbsp;&nbsp;USER</i>
-	<i class="fa fa-power-off">&nbsp;&nbsp;&nbsp;SIGN OUT</i>
+	
 
 </div>
 	<br><br><br><br><br><br>
 	<center>
 	<div class="message">
-		<h3 port>Hi, I'm Babalola Janemart
-		Web Developer, Graphics Designer</h3>
-		<span class="work">Featured work and creative projects</span>
+		<h1 port>Welcome to <b style="color: gold;"> Lady Smart</b> Portfolio</h1>
+		<br />
+		<h6 class="work">I focus on creating modern websites, eye-catching designs and data-driven solutions that help brands grow, connect, and stand out in the digital world.</h6>
 		<br/>
 		<button class="view">View my work</button>
 	</div>
@@ -302,28 +316,28 @@
 		<div class="parent">
 		<div class="sub_card">
 			<div class="card">
-			<div class="card-image"></div>
-				<h3>Project image 1</h3>
+			<img src="bussin.jpg" alt="web dev" class="card-image">
+			<h3>Web Development</h3>
 				<p>
-        	       Brief desciption of the project here
+        	      A responsive and modern business website built with clean layouts, fast performance and user-friendly navigation to improve brand visibilty and customer engagements.
                 </p>
             </div>
 		</div>
 		<div class="sub_card">
 			<div class="card">
-			<div class="card-image"></div>
-				<h3>Project image 2</h3>
+			<img src="graphics de.jpg" alt="graphics" class="card-image">
+				<h3>Graphics Design</h3>
 				<p>
-        	       Brief desciption of the project here
+        	       Professional flyers, logos, social media designs and branding materials created to give businesses a strong visual presence.
                 </p>
             </div>
 		</div>
 		<div class="sub_card">
 			<div class="card">
-			<div class="card-image"></div>
-				<h3>Project image 3</h3>
+			<img src="sales.jpg" alt="data analysis" class="card-image">
+				<h3>Data Analysis</h3>
 				<p>
-        	       Brief desciption of the project here
+        	       Analyzed and visualized business data to uncover trends, track performance and support smarter decision-making.
                 </p>
             </div>
          </div>
@@ -331,19 +345,18 @@
  </div>
 
 
+      	<p class="feat">About Me</p>
 	<section class="about">
-	<div><img src="janesmart.jpg" alt="Janemart" class="main_image"/></div>
-	<div class="about-content">
+	<div class="img"><img src="janesmart.jpg" alt="Janemart" class="main_image"/></div>
 
-      <div class="section-title">
-        About Me
-      </div>
-      <h1>I am Babalola Janemart, A Mechatronics Engineer,Graphics designer, Web developer, Data Analyst(Business Analyst)</p>
-		<p>
-        I create clean, modern and scalable
-        interfaces with strong attention
-        to detail and user experience.
-      </p>
+	<div class="about-content">
+     
+      <span>I am a passionate digital creative, skilled in web development, graphics design and data analysis. I enjoy building functional websites, designing impactful visuals and transforming raw data into meaningful insights.</span>
+    
+		<span>
+        I create clean, modern and scalable interfaces with strong attention to detail and user experience.
+        My goal is to help individuals, brands and bussinesses grow through creativity, technology and smart digital solutions.
+      </span>
       <button class="btn">
         Learn more
       </button>
@@ -354,9 +367,12 @@
 
 	<div class="Ready">
 		<b>Ready to work together?</b>
-		<p>Get in touch and let's create something amazing </p>
-			<button class="start">Start a project</button>
+		<br />
+		<p>Get in touch and let's bring your ideas to life through creative design, modern web solutions and data-driven strategies.</p>
+		<button class="start">Start a project</button>
 	</div>	
+
+	
 
 	<div class="bottom_nav">
 		<p>&copy; 2026 Janemart. All Rights Reserved</p>
